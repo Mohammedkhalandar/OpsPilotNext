@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OpsPilotNext.Api/OpsPilotNext.Api.csproj" />
+    <Project Path="src/OpsPilotNext.Application/OpsPilotNext.Application.csproj" />
+    <Project Path="src/OpsPilotNext.Domain/OpsPilotNext.Domain.csproj" />
+    <Project Path="src/OpsPilotNext.Infrastructure/OpsPilotNext.Infrastructure.csproj" />
+    <Project Path="src/OpsPilotNext.SharedKernel/OpsPilotNext.SharedKernel.csproj" />
+  </Folder>
+</Solution>

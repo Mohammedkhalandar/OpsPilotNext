@@ -1,0 +1,63 @@
+### Create Company
+POST http://localhost:5253/api/Companies
+Content-Type: application/json
+
+{
+  "name": "Tech Solutions Pvt Ltd",
+  "description": "Software development company",
+  "email": "info@techsolutions.com",
+  "createdBy": "Mohammed"
+}
+
+
+### Get All Companies
+GET http://localhost:5253/api/Companies
+
+
+### Get Company By ID
+GET http://localhost:5253/api/Companies/ee6adcec-0dfd-494f-9a5d-9a3400f9d7d1
+
+
+### Update Employee
+PUT http://localhost:5253/api/Employees/2b17871c-1634-49d2-9a51-fde466db062c
+Content-Type: application/json
+
+{
+  "id": "2b17871c-1634-49d2-9a51-fde466db062c",
+  "firstName": "Rahul",
+  "lastName": "Kumar Updated",
+  "email": "rahul.updated@techsolutions.com",
+  "phone": "9876543210",
+  "jobTitle": "Senior Software Developer",
+  "updatedBy": "Mohammed"
+}
+
+### Delete Company
+DELETE http://localhost:5253/api/Companies/ee6adcec-0dfd-494f-9a5d-9a3400f9d7d1
+
+
+### Toggle Company Status
+PATCH http://localhost:5253/api/Companies/ee6adcec-0dfd-494f-9a5d-9a3400f9d7d1/status
+
+### Create Employee
+POST http://localhost:5253/api/Employees
+Content-Type: application/json
+
+{
+  "companyId": "07e3dc09-15ed-4811-b986-883045ca208d",
+  "firstName": "Rahul",
+  "lastName": "Kumar",
+  "email": "rahul@techsolutions.com",
+  "phone": "9876543210",
+  "jobTitle": "Software Developer",
+  "createdBy": "Mohammed"
+}
+
+### Get All Employees
+GET http://localhost:5253/api/Employees
+
+### Get Employee By ID
+GET http://localhost:5253/api/Employees/2b17871c-1634-49d2-9a51-fde466db062c
+
+### Toggle Employee Status
+PATCH http://localhost:5253/api/Employees/2b17871c-1634-49d2-9a51-fde466db062c/status
